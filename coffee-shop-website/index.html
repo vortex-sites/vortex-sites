@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velvet & Bean Co. | Artisanal Coffee Shop & Roastery</title>
+    <meta name="description" content="Experience master-crafted artisanal espresso, pour-overs, and single-origin coffee beans at Velvet & Bean Co. Order online or reserve a table today.">
+    <meta name="theme-color" content="#120D0A">
+
+    <!-- Open Graph / Social -->
+    <meta property="og:title" content="Velvet & Bean Co. | Artisanal Coffee Shop & Roastery">
+    <meta property="og:description" content="Master-crafted artisanal coffee, ethically sourced beans, and an exquisite atmosphere. Order ahead or reserve your table.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://velvetandbeanco.com">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1200&q=80">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Velvet & Bean Co. | Artisanal Coffee Shop">
+    <meta name="twitter:description" content="Exquisite artisanal coffee, single-origin beans, and online ordering.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1200&q=80">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Inline SVG Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%23120D0A' stroke='%23D4AF37' stroke-width='4'/><path d='M30 45 C30 65, 70 65, 70 45 Z' fill='none' stroke='%23D4AF37' stroke-width='5'/><path d='M50 20 L50 32' stroke='%23D4AF37' stroke-width='4' stroke-linecap='round'/><path d='M40 24 L42 32' stroke='%23D4AF37' stroke-width='4' stroke-linecap='round'/><path d='M60 24 L58 32' stroke='%23D4AF37' stroke-width='4' stroke-linecap='round'/></svg>">
+<link rel="canonical" href="https://vortex-sites.github.io/vortex-sites/coffee-shop-website/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Velvet & Bean Co. | Artisanal Coffee Shop & Roastery","url":"https://vortex-sites.github.io/vortex-sites/coffee-shop-website/"}</script>
+</head>
+<body>
+    <noscript>
+        <div style="background: #120D0A; color: #F5EFEB; padding: 20px; text-align: center; font-family: sans-serif;">
+            Velvet & Bean Co. requires JavaScript enabled to provide a seamless menu ordering and reservation experience. Please enable JavaScript in your browser settings.
+        </div>
+    </noscript>
+
+    <!-- Skip Link for Accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Top Announcement Bar -->
+    <div class="announcement-bar" role="region" aria-label="Announcement">
+        <p>✨ Free artisanal sample bag with all online bean orders over $45. <a href="#menu" class="announcement-link">Explore Menu</a></p>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header class="site-header" id="header">
+        <div class="header-container">
+            <a href="#" class="brand-logo" aria-label="Velvet & Bean Co. Home">
+                <svg class="logo-icon" width="36" height="36" viewBox="0 0 100 100" aria-hidden="true">
+                    <circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="6"/>
+                    <path d="M30 42 C30 62, 70 62, 70 42 Z" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/>
+                    <path d="M50 18 L50 30" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+                    <path d="M38 22 L42 30" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+                    <path d="M62 22 L58 30" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+                </svg>
+                <span class="brand-name">Velvet & Bean</span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+                <ul class="nav-list">
+                    <li><a href="#story" class="nav-link">Our Heritage</a></li>
+                    <li><a href="#menu" class="nav-link">Menu & Roasts</a></li>
+                    <li><a href="#origins" class="nav-link">Bean Origins</a></li>
+                    <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                    <li><a href="#visit" class="nav-link">Visit Us</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button type="button" class="btn-icon reservation-trigger" id="reservation-trigger" aria-label="Open Table Reservation Modal">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                    <span class="action-label">Reserve</span>
+                </button>
+                <button type="button" class="btn-icon cart-trigger" id="cart-trigger" aria-label="Open Shopping Cart and Order Drawer">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                    <span class="cart-badge" id="cart-badge">0</span>
+                    <span class="action-label">Order</span>
+                </button>
+                <button type="button" class="mobile-menu-toggle" id="mobile-menu-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+                    <span class="hamburger-bar"></span>
+                    <span class="hamburger-bar"></span>
+                    <span class="hamburger-bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="hero-background">
+                <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=2000&q=85" alt="Pour over coffee being brewed in a luxury artisanal cafe" class="hero-bg-image" fetchpriority="high">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-content container">
+                <div class="hero-badge animate-on-load">
+                    <span class="gold-dot"></span>
+                    <span>Crafted with Obsession & Precision</span>
+                </div>
+                <h1 class="hero-title animate-on-load">Where Artistry Meets the Perfect Brew</h1>
+                <p class="hero-subtitle animate-on-load">
+                    Immerse your senses in rare micro-lot single origins, precision espresso extractions, and a tranquil sanctuary designed for coffee purists.
+                </p>
+                <div class="hero-cta-group animate-on-load">
+                    <a href="#menu" class="btn btn-primary">
+                        <span>Explore Our Menu</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                    <button type="button" class="btn btn-secondary reservation-trigger">
+                        <span>Book a Table</span>
+                    </button>
+                </div>
+                <div class="hero-metrics animate-on-load">
+                    <div class="metric-item">
+                        <span class="metric-number">100%</span>
+                        <span class="metric-label">Ethically Sourced</span>
+                    </div>
+                    <div class="metric-divider"></div>
+                    <div class="metric-item">
+                        <span class="metric-number">14</span>
+                        <span class="metric-label">Micro-Lot Origins</span>
+                    </div>
+                    <div class="metric-divider"></div>
+                    <div class="metric-item">
+                        <span class="metric-number">4.9★</span>
+                        <span class="metric-label">Customer Rating</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-scroll-indicator">
+                <span>Scroll to Discover</span>
+                <div class="scroll-mouse">
+                    <div class="scroll-wheel"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Brand Story Section -->
+        <section class="story-section section-padding" id="story">
+            <div class="container">
+                <div class="story-grid">
+                    <div class="story-visuals reveal-on-scroll">
+                        <div class="story-img-main">
+                            <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1000&q=80" alt="Barista carefully tamping espresso grounds" loading="lazy">
+                        </div>
+                        <div class="story-img-badge">
+                            <div class="badge-inner">
+                                <span class="badge-year">Est.</span>
+                                <span class="badge-num">2018</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="story-content reveal-on-scroll">
+                        <span class="section-tag">Our Heritage</span>
+                        <h2 class="section-title">The Pursuit of Liquid Velvet in Every Cup</h2>
+                        <p class="story-lead">
+                            Founded by master roasters and sensory scientists, Velvet & Bean Co. was born out of a singular obsession: elevating coffee from a morning routine into an exquisite sensory ritual.
+                        </p>
+                        <p class="story-text">
+                            We partner directly with high-altitude family farms across Ethiopia, Colombia, and Sumatra. Every bean is hand-sorted, roasted in small batches on vintage cast-iron roasters, and cupped rigorously to ensure optimum flavor clarity, aromatic complexity, and velvety body.
+                        </p>
+                        <div class="story-features">
+                            <div class="story-feature-item">
+                                <div class="feature-icon-wrap">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                                </div>
+                                <div>
+                                    <h3>Direct Fair Trade</h3>
+                                    <p>Paying 40% above fair trade standards to uplift grower communities.</p>
+                                </div>
+                            </div>
+                            <div class="story-feature-item">
+                                <div class="feature-icon-wrap">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                                </div>
+                                <div>
+                                    <h3>Freshness Guaranteed</h3>
+                                    <p>Roasted weekly and shipped at peak degassing for optimum bloom.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Menu Section -->
+        <section class="menu-section section-padding bg-alt" id="menu">
+            <div class="container">
+                <div class="section-header text-center reveal-on-scroll">
+                    <span class="section-tag">Artisanal Offerings</span>
+                    <h2 class="section-title">Curated Menu & Signature Roasts</h2>
+                    <p class="section-desc">Handcrafted beverages and whole bean bags ready for immediate pickup or delivery.</p>
+                </div>
+
+                <!-- Menu Category Tabs -->
+                <div class="menu-tabs reveal-on-scroll" role="tablist" aria-label="Menu Categories">
+                    <button type="button" class="tab-btn active" role="tab" aria-selected="true" aria-controls="menu-grid" data-category="all">All Creations</button>
+                    <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="menu-grid" data-category="espresso">Espresso Bar</button>
+                    <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="menu-grid" data-category="pour-over">Pour Over</button>
+                    <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="menu-grid" data-category="cold-brew">Cold Brew</button>
+                    <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="menu-grid" data-category="specialties">Specialties</button>
+                    <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="menu-grid" data-category="beans">Whole Bean Bags</button>
+                </div>
+
+                <!-- Menu Grid -->
+                <div class="menu-grid reveal-on-scroll" id="menu-grid" role="region" aria-live="polite">
+                    <!-- Dynamic Items Injected by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Bean Origin Stories Section -->
+        <section class="origins-section section-padding" id="origins">
+            <div class="container">
+                <div class="section-header text-center reveal-on-scroll">
+                    <span class="section-tag">Traceability & Terroir</span>
+                    <h2 class="section-title">Stories From The Source</h2>
+                    <p class="section-desc">Discover the unique microclimates and dedicated farmers behind our prized seasonal beans.</p>
+                </div>
+
+                <div class="origins-grid">
+                    <!-- Origin 1 -->
+                    <article class="origin-card reveal-on-scroll">
+                        <div class="origin-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=80" alt="Coffee cherries growing in high altitude Ethiopian plantation" loading="lazy">
+                            <span class="origin-badge">Ethiopia Yirgacheffe</span>
+                        </div>
+                        <div class="origin-content">
+                            <div class="origin-meta">
+                                <span>Altitude: 2,100m</span>
+                                <span>Process: Washed</span>
+                            </div>
+                            <h3>Gedeo Zone Cooperative</h3>
+                            <p>Grown in mineral-rich volcanic soil under shade trees. Features dazzling notes of jasmine, bergamot, and white peach with a silky tea-like finish.</p>
+                            <button type="button" class="btn-text" onclick="window.location.href='#menu'">
+                                <span>Order This Roast</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- Origin 2 -->
+                    <article class="origin-card reveal-on-scroll">
+                        <div class="origin-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=800&q=80" alt="Coffee plantation in Colombian mountain ranges" loading="lazy">
+                            <span class="origin-badge">Colombia Huila</span>
+                        </div>
+                        <div class="origin-content">
+                            <div class="origin-meta">
+                                <span>Altitude: 1,850m</span>
+                                <span>Process: Honey</span>
+                            </div>
+                            <h3>Finca El Paraiso</h3>
+                            <p>Carefully managed by third-generation agronomists. Exhibits luscious dark chocolate, baked caramel sweetness, and a bright red apple acidity.</p>
+                            <button type="button" class="btn-text" onclick="window.location.href='#menu'">
+                                <span>Order This Roast</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- Origin 3 -->
+                    <article class="origin-card reveal-on-scroll">
+                        <div class="origin-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80" alt="Sumatran coffee drying under tropical canopy" loading="lazy">
+                            <span class="origin-badge">Sumatra Kerinci</span>
+                        </div>
+                        <div class="origin-content">
+                            <div class="origin-meta">
+                                <span>Altitude: 1,600m</span>
+                                <span>Process: Wet-Hulled</span>
+                            </div>
+                            <h3>Kerinci Highlands</h3>
+                            <p>Grown near Mount Kerinci's volcanic slopes. A heavy, syrupy body boasting complex cedar, black cherry, and earthy pipe tobacco undertones.</p>
+                            <button type="button" class="btn-text" onclick="window.location.href='#menu'">
+                                <span>Order This Roast</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                            </button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Customer Reviews Carousel Section -->
+        <section class="reviews-section section-padding bg-alt" id="reviews">
+            <div class="container">
+                <div class="section-header text-center reveal-on-scroll">
+                    <span class="section-tag">Testimonials</span>
+                    <h2 class="section-title">Loved by Coffee Connoisseurs</h2>
+                    <p class="section-desc">See what our community has to say about our brews, ambience, and hospitality.</p>
+                </div>
+
+                <div class="reviews-carousel-container reveal-on-scroll">
+                    <div class="reviews-track" id="reviews-track">
+                        <!-- Review 1 -->
+                        <div class="review-card">
+                            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                            <blockquote class="review-quote">
+                                "The Flat White at Velvet & Bean is nothing short of a masterpiece. Silky microfoam with perfect caramel notes that linger on the palate. Easily my daily sanctuary."
+                            </blockquote>
+                            <div class="reviewer-info">
+                                <div class="reviewer-avatar">
+                                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80" alt="Elena Vance" loading="lazy">
+                                </div>
+                                <div>
+                                    <cite class="reviewer-name">Elena Vance</cite>
+                                    <span class="reviewer-title">Food & Beverage Journalist</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Review 2 -->
+                        <div class="review-card">
+                            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                            <blockquote class="review-quote">
+                                "Ordering whole beans online has been a revelation. The Yirgacheffe arrives freshly roasted with the degassing valve still active. Unrivaled aroma and taste."
+                            </blockquote>
+                            <div class="reviewer-info">
+                                <div class="reviewer-avatar">
+                                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" alt="Marcus Thorne" loading="lazy">
+                                </div>
+                                <div>
+                                    <cite class="reviewer-name">Marcus Thorne</cite>
+                                    <span class="reviewer-title">Architect & Regular Patron</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Review 3 -->
+                        <div class="review-card">
+                            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                            <blockquote class="review-quote">
+                                "The table reservation system made planning our weekend brunch seamless. The Nitro Cold Brew paired with their cardamom bun is an absolute must-try combination."
+                            </blockquote>
+                            <div class="reviewer-info">
+                                <div class="reviewer-avatar">
+                                    <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=200&q=80" alt="Sophia Chen" loading="lazy">
+                                </div>
+                                <div>
+                                    <cite class="reviewer-name">Sophia Chen</cite>
+                                    <span class="reviewer-title">UX Designer & Coffee Enthusiast</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Carousel Controls -->
+                    <div class="carousel-controls">
+                        <button type="button" class="carousel-btn prev-btn" id="prev-review" aria-label="Previous Review">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                        </button>
+                        <div class="carousel-dots" id="carousel-dots" role="tablist" aria-label="Review Navigation Dots">
+                            <button type="button" class="dot active" role="tab" aria-selected="true" data-index="0" aria-label="Slide 1"></button>
+                            <button type="button" class="dot" role="tab" aria-selected="false" data-index="1" aria-label="Slide 2"></button>
+                            <button type="button" class="dot" role="tab" aria-selected="false" data-index="2" aria-label="Slide 3"></button>
+                        </div>
+                        <button type="button" class="carousel-btn next-btn" id="next-review" aria-label="Next Review">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hours & Location Section -->
+        <section class="visit-section section-padding" id="visit">
+            <div class="container">
+                <div class="visit-grid">
+                    <div class="visit-info reveal-on-scroll">
+                        <span class="section-tag">Sanctuary & Roastery</span>
+                        <h2 class="section-title">Visit Our Flagship Lounge</h2>
+                        <p class="visit-text">
+                            Step away from the city bustle into an acoustic haven crafted with warm timber, travertine stone, and the soothing hum of our La Marzocco espresso machine.
+                        </p>
+
+                        <div class="visit-details-list">
+                            <div class="visit-detail-item">
+                                <div class="visit-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                </div>
+                                <div>
+                                    <h3>Location</h3>
+                                    <p>442 Artisanal Way, Suite 100<br>SoHo District, New York, NY 10012</p>
+                                </div>
+                            </div>
+
+                            <div class="visit-detail-item">
+                                <div class="visit-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                                </div>
+                                <div>
+                                    <h3>Opening Hours</h3>
+                                    <p>Monday – Friday: 6:30 AM – 7:00 PM<br>Saturday – Sunday: 7:00 PM – 8:00 PM</p>
+                                </div>
+                            </div>
+
+                            <div class="visit-detail-item">
+                                <div class="visit-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                                </div>
+                                <div>
+                                    <h3>Concierge Line</h3>
+                                    <p>(212) 555-VELVET<br>concierge@velvetandbeanco.com</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="visit-actions">
+                            <button type="button" class="btn btn-primary reservation-trigger">
+                                <span>Reserve a Table</span>
+                            </button>
+                            <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                                <span>Open in Maps</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="visit-map-container reveal-on-scroll">
+                        <div class="map-frame-wrapper">
+                            <!-- Styled Interactive Map Mock / Embed -->
+                            <iframe title="Velvet and Bean Co. Location Map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.217676774614!2d-74.002!3d40.728!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zM4KwNDMnND0uOCJOIDc0wrAwMCcwNy4yIlc!5e0!3m2!1sen!2sus!4v1650000000000!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col brand-col">
+                    <a href="#" class="brand-logo footer-logo">
+                        <svg class="logo-icon" width="32" height="32" viewBox="0 0 100 100" aria-hidden="true">
+                            <circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="6"/>
+                            <path d="M30 42 C30 62, 70 62, 70 42 Z" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/>
+                            <path d="M50 18 L50 30" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+                        </svg>
+                        <span class="brand-name">Velvet & Bean Co.</span>
+                    </a>
+                    <p class="footer-desc">
+                        Master-crafted espresso, single-origin pour-overs, and an uncompromising commitment to artisanal excellence.
+                    </p>
+                    <div class="social-links" aria-label="Social Media">
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        </a>
+                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3.8l.2-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                        </a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#story">Our Heritage</a></li>
+                        <li><a href="#menu">Menu & Roasts</a></li>
+                        <li><a href="#origins">Bean Origins</a></li>
+                        <li><a href="#reviews">Testimonials</a></li>
+                        <li><a href="#visit">Location & Hours</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Artisanal Menu</h3>
+                    <ul class="footer-links">
+                        <li><a href="#menu" data-cat-link="espresso">Signature Espresso</a></li>
+                        <li><a href="#menu" data-cat-link="pour-over">Pour Over Rituals</a></li>
+                        <li><a href="#menu" data-cat-link="cold-brew">Nitro Cold Brew</a></li>
+                        <li><a href="#menu" data-cat-link="specialties">Velvet Specialties</a></li>
+                        <li><a href="#menu" data-cat-link="beans">Whole Bean Bags</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col newsletter-col">
+                    <h3>The Coffee Journal</h3>
+                    <p>Subscribe to receive brewing guides, secret menu launches, and private tasting invites.</p>
+                    <form class="newsletter-form" id="newsletter-form">
+                        <div class="input-group">
+                            <input type="email" id="newsletter-email" placeholder="Enter your email" required aria-label="Email address for newsletter">
+                            <button type="submit" class="btn btn-primary" aria-label="Subscribe">
+                                <span>Join</span>
+                            </button>
+                        </div>
+                        <span class="form-feedback" id="newsletter-feedback" aria-live="polite"></span>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year">2025</span> Velvet & Bean Co. All rights reserved.</p>
+                <div class="legal-links">
+                    <a href="#" id="privacy-link">Privacy Policy</a>
+                    <a href="#" id="terms-link">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart / Order Drawer & Checkout Modal -->
+    <div class="cart-drawer-overlay" id="cart-drawer-overlay" aria-hidden="true">
+        <div class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title">
+            <div class="drawer-header">
+                <div class="drawer-title-wrap">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                    <h2 id="cart-drawer-title">Your Order & Bag</h2>
+                </div>
+                <button type="button" class="drawer-close" id="cart-close" aria-label="Close cart drawer">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                </button>
+            </div>
+
+            <div class="drawer-body" id="cart-items-container">
+                <!-- Cart items dynamically rendered here -->
+            </div>
+
+            <div class="drawer-footer" id="cart-footer">
+                <div class="cart-summary-row">
+                    <span>Subtotal</span>
+                    <span id="cart-subtotal">$0.00</span>
+                </div>
+                <div class="cart-summary-row">
+                    <span>Estimated Tax</span>
+                    <span id="cart-tax">$0.00</span>
+                </div>
+                <div class="cart-summary-row total-row">
+                    <span>Total</span>
+                    <span id="cart-total">$0.00</span>
+                </div>
+                <div class="fulfillment-selector">
+                    <label class="fulfillment-option">
+                        <input type="radio" name="fulfillment" value="pickup" checked>
+                        <span>Store Pickup (Ready in 15m)</span>
+                    </label>
+                    <label class="fulfillment-option">
+                        <input type="radio" name="fulfillment" value="delivery">
+                        <span>Local Courier Delivery (+$4.99)</span>
+                    </label>
+                </div>
+                <button type="button" class="btn btn-primary btn-block" id="checkout-btn">
+                    <span>Proceed to Checkout</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Simulated Checkout Modal / Success State -->
+    <div class="modal-overlay" id="checkout-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="checkout-modal-title">
+        <div class="modal-content">
+            <button type="button" class="modal-close" id="checkout-modal-close" aria-label="Close checkout modal">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            </button>
+            <div id="checkout-form-view">
+                <div class="modal-header">
+                    <h2 id="checkout-modal-title">Complete Your Order</h2>
+                    <p>Enter your details for secure payment and fulfillment confirmation.</p>
+                </div>
+                <form id="order-form" class="modal-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="order-name">Full Name *</label>
+                            <input type="text" id="order-name" required placeholder="Elena Vance" autocomplete="name">
+                        </div>
+                        <div class="form-group">
+                            <label for="order-phone">Phone Number *</label>
+                            <input type="tel" id="order-phone" required placeholder="(555) 000-0000" autocomplete="tel">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="order-email">Email Address *</label>
+                        <input type="email" id="order-email" required placeholder="elena@example.com" autocomplete="email">
+                    </div>
+                    <div class="form-group" id="address-group" style="display: none;">
+                        <label for="order-address">Delivery Street Address *</label>
+                        <input type="text" id="order-address" placeholder="123 Luxury Ave, Apt 4B, New York, NY" autocomplete="street-address">
+                    </div>
+                    <div class="form-group">
+                        <label for="order-notes">Barista / Kitchen Notes (Optional)</label>
+                        <textarea id="order-notes" rows="2" placeholder="E.g., Oat milk instead of whole milk, extra hot..."></textarea>
+                    </div>
+                    <div class="payment-mock-box">
+                        <div class="payment-header">
+                            <span>Secure Card Payment</span>
+                            <div class="card-icons">
+                                <span class="card-tag">VISA</span>
+                                <span class="card-tag">MC</span>
+                                <span class="card-tag">AMEX</span>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="card-number">Card Number *</label>
+                            <input type="text" id="card-number" placeholder="•••• •••• •••• ••••" maxlength="19" required autocomplete="cc-number">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="card-expiry">Expiry Date *</label>
+                                <input type="text" id="card-expiry" placeholder="MM/YY" maxlength="5" required autocomplete="cc-exp">
+                            </div>
+                            <div class="form-group">
+                                <label for="card-cvc">CVC *</label>
+                                <input type="password" id="card-cvc" placeholder="123" maxlength="4" required autocomplete="cc-csc">
+                            </div>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block" id="submit-order-btn">
+                        <span>Authorize & Place Order</span>
+                    </button>
+                    <span class="form-feedback" id="order-feedback" aria-live="polite"></span>
+                </form>
+            </div>
+
+            <!-- Order Success Confirmation View -->
+            <div id="checkout-success-view" class="success-view" style="display: none;">
+                <div class="success-icon-wrap">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                </div>
+                <h2>Order Confirmed Successfully!</h2>
+                <p id="success-message-text">Thank you for ordering with Velvet & Bean Co. Your order #VB-8492 is being prepared by our master baristas.</p>
+                <div class="success-actions">
+                    <button type="button" class="btn btn-primary" id="success-close-btn">
+                        <span>Return to Lounge</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Table Reservation Modal -->
+    <div class="modal-overlay" id="reservation-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="reservation-modal-title">
+        <div class="modal-content">
+            <button type="button" class="modal-close" id="reservation-modal-close" aria-label="Close reservation modal">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            </button>
+
+            <div id="reservation-form-view">
+                <div class="modal-header">
+                    <h2 id="reservation-modal-title">Reserve Your Table</h2>
+                    <p>Secure your seating in our flagship sanctuary for coffee tastings or weekend brunch.</p>
+                </div>
+                <form id="reservation-form" class="modal-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="res-name">Full Name *</label>
+                            <input type="text" id="res-name" required placeholder="Marcus Thorne" autocomplete="name">
+                        </div>
+                        <div class="form-group">
+                            <label for="res-phone">Phone Number *</label>
+                            <input type="tel" id="res-phone" required placeholder="(555) 000-0000" autocomplete="tel">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="res-date">Date *</label>
+                            <input type="date" id="res-date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="res-time">Time Slot *</label>
+                            <select id="res-time" required>
+                                <option value="" disabled selected>Select Time</option>
+                                <option value="08:00 AM">08:00 AM - Morning Brew</option>
+                                <option value="09:30 AM">09:30 AM - Peak Aroma</option>
+                                <option value="11:00 AM">11:00 AM - Brunch Seating</option>
+                                <option value="01:00 PM">01:00 PM - Afternoon Cupping</option>
+                                <option value="03:30 PM">03:30 PM - Twilight Roast</option>
+                                <option value="05:30 PM">05:30 PM - Evening Lounge</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="res-guests">Party Size *</label>
+                            <select id="res-guests" required>
+                                <option value="1">1 Guest (Solo Tasting)</option>
+                                <option value="2" selected>2 Guests (Intimate Table)</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests (Standard Table)</option>
+                                <option value="6">6 Guests (Corner Booth)</option>
+                                <option value="8">8 Guests (Private Alcove)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="res-seating">Seating Preference</label>
+                            <select id="res-seating">
+                                <option value="Indoor Main Lounge">Indoor Main Lounge</option>
+                                <option value="Window Bar Seating">Window Bar Seating</option>
+                                <option value="Garden Atrium">Garden Atrium</option>
+                                <option value="Roastery Counter">Roastery Counter View</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="res-requests">Special Requests (Optional)</label>
+                        <textarea id="res-requests" rows="2" placeholder="E.g., High chair needed, celebrating an anniversary..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block" id="submit-reservation-btn">
+                        <span>Confirm Table Reservation</span>
+                    </button>
+                    <span class="form-feedback" id="reservation-feedback" aria-live="polite"></span>
+                </form>
+            </div>
+
+            <!-- Reservation Success Confirmation View -->
+            <div id="reservation-success-view" class="success-view" style="display: none;">
+                <div class="success-icon-wrap">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                </div>
+                <h2>Reservation Confirmed!</h2>
+                <p id="res-success-message-text">Your table has been successfully reserved. A confirmation SMS and email have been dispatched.</p>
+                <div class="success-actions">
+                    <button type="button" class="btn btn-primary" id="res-success-close-btn">
+                        <span>Return to Lounge</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- JavaScript Application Logic -->
+    <script src="script.js"></script>
+</body>
+</html>
